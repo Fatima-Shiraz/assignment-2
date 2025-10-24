@@ -1,0 +1,39 @@
+body {
+  background-color: navy;
+  color: white;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h1 {
+  color: white;
+  font-size: 40px;
+  margin-top: 30px;
+}
+
+img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 5px solid lightgray;
+  margin-top: 15px;
+}
+ol {
+  text-align: left;
+  max-width: 800px;
+  margin: 30px;
+  line-height: 1.6;
+}
+li {
+  margin-bottom: 23px;
+}
+p {
+  color: #00ff6a;
+  background-color: midnightblue;
+  padding: 10px;
+  border-radius: 8px;
+}
+.name {
+  color: #00ff6a;
+}
